@@ -12,7 +12,7 @@ import sys
 PAGE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "index.html")
 OUT = PAGE.parent / "ics"
 LOCATIE = "Zaal Plazarama, Overwinningsstraat 133, 2830 Willebroek"
-LINK = "https://claude.ai/artifact/XRBqWM4YAUP3wRCTRvTqBE"
+LINK = "https://declerckfilipbelgium-netizen.github.io/go4dance/"
 TZ = """BEGIN:VTIMEZONE
 TZID:Europe/Brussels
 BEGIN:DAYLIGHT

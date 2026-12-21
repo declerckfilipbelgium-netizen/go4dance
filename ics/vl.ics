@@ -26,103 +26,103 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-09-fe@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
 SUMMARY:GO4DANCE Feestavond
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
- qWM4YAUP3wRCTRvTqBE
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://declerckfilipbelgium-n
+ etizen.github.io/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-vl@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;TZID=Europe/Brussels:20270115T191500
 DTEND;TZID=Europe/Brussels:20270115T203000
 SUMMARY:GO4DANCE Latino-mix gevorderden
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
- TqBE
+DESCRIPTION:Actuele kalender: https://declerckfilipbelgium-netizen.github.i
+ o/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-vl@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;TZID=Europe/Brussels:20270129T191500
 DTEND;TZID=Europe/Brussels:20270129T203000
 SUMMARY:GO4DANCE Latino-mix gevorderden
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
- TqBE
+DESCRIPTION:Actuele kalender: https://declerckfilipbelgium-netizen.github.i
+ o/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-vl@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;TZID=Europe/Brussels:20270219T191500
 DTEND;TZID=Europe/Brussels:20270219T203000
 SUMMARY:GO4DANCE Latino-mix gevorderden
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
- TqBE
+DESCRIPTION:Actuele kalender: https://declerckfilipbelgium-netizen.github.i
+ o/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-vl@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;TZID=Europe/Brussels:20270305T191500
 DTEND;TZID=Europe/Brussels:20270305T203000
 SUMMARY:GO4DANCE Latino-mix gevorderden
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
- TqBE
+DESCRIPTION:Actuele kalender: https://declerckfilipbelgium-netizen.github.i
+ o/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-26-vl@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;TZID=Europe/Brussels:20270326T191500
 DTEND;TZID=Europe/Brussels:20270326T203000
 SUMMARY:GO4DANCE Latino-mix gevorderden
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
- TqBE
+DESCRIPTION:Actuele kalender: https://declerckfilipbelgium-netizen.github.i
+ o/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-vl@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;TZID=Europe/Brussels:20270416T191500
 DTEND;TZID=Europe/Brussels:20270416T203000
 SUMMARY:GO4DANCE Latino-mix gevorderden
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
- TqBE
+DESCRIPTION:Actuele kalender: https://declerckfilipbelgium-netizen.github.i
+ o/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23-vl@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;TZID=Europe/Brussels:20270423T191500
 DTEND;TZID=Europe/Brussels:20270423T203000
 SUMMARY:GO4DANCE Latino-mix gevorderden
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
- TqBE
+DESCRIPTION:Actuele kalender: https://declerckfilipbelgium-netizen.github.i
+ o/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-di@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
 SUMMARY:GO4DANCE Diner-dansavond
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
- qWM4YAUP3wRCTRvTqBE
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://declerckfilipbelgium-n
+ etizen.github.io/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

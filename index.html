@@ -228,7 +228,7 @@ const DATA=JSON.parse(document.getElementById('data').textContent);
 const G=DATA.groepen,W=DATA.wijzigingen;
 const hm=t=>t?t.replace(':','.'):'';
 Object.values(G).forEach(g=>{g.t=g.van?(g.toonTot?`${hm(g.van)} – ${hm(g.tot)}`:hm(g.van)):''});
-const E=DATA.lessen.map(([d,g,les,o])=>{if(les&&typeof les=='object'){o=les;les=0}const e={d,g};if(les)e.les=les;if(o&&o.van)e.t=G[g].toonTot?`${hm(o.van)} – ${hm(o.tot||G[g].tot)}`:hm(o.van);return e});
+const E=DATA.lessen.map(([d,g,les,o])=>{if(les&&typeof les=='object'){o=les;les=0}const e={d,g};if(les)e.les=les;if(o&&o.p)e.p=1;if(o&&o.van)e.t=G[g].toonTot?`${hm(o.van)} – ${hm(o.tot||G[g].tot)}`:hm(o.van);return e});
 
 /* ===== verwerken ===== */
 W.forEach(w=>{

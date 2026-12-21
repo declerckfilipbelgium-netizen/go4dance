@@ -26,98 +26,98 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-09-fe@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
 SUMMARY:GO4DANCE Feestavond
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
- qWM4YAUP3wRCTRvTqBE
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://declerckfilipbelgium-n
+ etizen.github.io/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-di@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
 SUMMARY:GO4DANCE Diner-dansavond
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
- qWM4YAUP3wRCTRvTqBE
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://declerckfilipbelgium-n
+ etizen.github.io/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-28-zd@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 TRANSP:TRANSPARENT
 SUMMARY:GO4DANCE Geleide zomerdansavond
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
- qWM4YAUP3wRCTRvTqBE
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://declerckfilipbelgium-n
+ etizen.github.io/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-11-zd@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 TRANSP:TRANSPARENT
 SUMMARY:GO4DANCE Geleide zomerdansavond
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
- qWM4YAUP3wRCTRvTqBE
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://declerckfilipbelgium-n
+ etizen.github.io/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-16-zd@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 TRANSP:TRANSPARENT
 SUMMARY:GO4DANCE Geleide zomerdansavond
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
- qWM4YAUP3wRCTRvTqBE
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://declerckfilipbelgium-n
+ etizen.github.io/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-30-zd@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 TRANSP:TRANSPARENT
 SUMMARY:GO4DANCE Geleide zomerdansavond
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
- qWM4YAUP3wRCTRvTqBE
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://declerckfilipbelgium-n
+ etizen.github.io/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-20-zd@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 TRANSP:TRANSPARENT
 SUMMARY:GO4DANCE Geleide zomerdansavond
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
- qWM4YAUP3wRCTRvTqBE
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://declerckfilipbelgium-n
+ etizen.github.io/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-10-zd@go4dance-kalender
-DTSTAMP:20261221T142002Z
+DTSTAMP:20261221T162500Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 TRANSP:TRANSPARENT
 SUMMARY:GO4DANCE Geleide zomerdansavond
 LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
-DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
- qWM4YAUP3wRCTRvTqBE
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://declerckfilipbelgium-n
+ etizen.github.io/go4dance/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
