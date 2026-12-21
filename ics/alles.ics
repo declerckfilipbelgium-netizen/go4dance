@@ -1,0 +1,739 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GO4DANCE//Lessenkalender//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GO4DANCE alle lessen
+X-WR-TIMEZONE:Europe/Brussels
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Brussels
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-21-ml@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20261221T184500
+DTEND;TZID=Europe/Brussels:20261221T200000
+SUMMARY:GO4DANCE Lijndans – les 10
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-m1@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20261221T200000
+DTEND;TZID=Europe/Brussels:20261221T211500
+SUMMARY:GO4DANCE 1ste jaar Latin/Ballroom – les 10
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-fe@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:GO4DANCE Feestavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
+ qWM4YAUP3wRCTRvTqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-ml@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270111T184500
+DTEND;TZID=Europe/Brussels:20270111T200000
+SUMMARY:GO4DANCE Lijndans – les 1
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-m1@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270111T200000
+DTEND;TZID=Europe/Brussels:20270111T211500
+SUMMARY:GO4DANCE 1ste jaar Latin/Ballroom – les 1
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-vl@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270115T191500
+DTEND;TZID=Europe/Brussels:20270115T203000
+SUMMARY:GO4DANCE Latino-mix gevorderden
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-da@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270115T210000
+DTEND;TZID=Europe/Brussels:20270116T000000
+SUMMARY:GO4DANCE Geleide dansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-z3@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270117T183000
+DTEND;TZID=Europe/Brussels:20270117T194500
+SUMMARY:GO4DANCE 3de jaar Latin/Ballroom – les 1
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-z5@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270117T194500
+DTEND;TZID=Europe/Brussels:20270117T210000
+SUMMARY:GO4DANCE 5de jaar Latin/Ballroom – les 1
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-ml@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270118T184500
+DTEND;TZID=Europe/Brussels:20270118T200000
+SUMMARY:GO4DANCE Lijndans – les 2
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-m1@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270118T200000
+DTEND;TZID=Europe/Brussels:20270118T211500
+SUMMARY:GO4DANCE 1ste jaar Latin/Ballroom – les 2
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-z3@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270124T183000
+DTEND;TZID=Europe/Brussels:20270124T194500
+SUMMARY:GO4DANCE 3de jaar Latin/Ballroom – les 2
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-z5@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270124T194500
+DTEND;TZID=Europe/Brussels:20270124T210000
+SUMMARY:GO4DANCE 5de jaar Latin/Ballroom – les 2
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-ml@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270125T184500
+DTEND;TZID=Europe/Brussels:20270125T200000
+SUMMARY:GO4DANCE Lijndans – les 3
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-m1@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270125T200000
+DTEND;TZID=Europe/Brussels:20270125T211500
+SUMMARY:GO4DANCE 1ste jaar Latin/Ballroom – les 3
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-vl@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270129T191500
+DTEND;TZID=Europe/Brussels:20270129T203000
+SUMMARY:GO4DANCE Latino-mix gevorderden
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-da@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270129T204500
+DTEND;TZID=Europe/Brussels:20270130T000000
+SUMMARY:GO4DANCE Geleide dansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-z3@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270131T183000
+DTEND;TZID=Europe/Brussels:20270131T194500
+SUMMARY:GO4DANCE 3de jaar Latin/Ballroom – les 3
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-z5@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270131T194500
+DTEND;TZID=Europe/Brussels:20270131T210000
+SUMMARY:GO4DANCE 5de jaar Latin/Ballroom – les 3
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-ml@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270201T184500
+DTEND;TZID=Europe/Brussels:20270201T200000
+SUMMARY:GO4DANCE Lijndans – les 4
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-m1@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270201T200000
+DTEND;TZID=Europe/Brussels:20270201T211500
+SUMMARY:GO4DANCE 1ste jaar Latin/Ballroom – les 4
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-07-z3@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270207T183000
+DTEND;TZID=Europe/Brussels:20270207T194500
+SUMMARY:GO4DANCE 3de jaar Latin/Ballroom – les 4
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-07-z5@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270207T194500
+DTEND;TZID=Europe/Brussels:20270207T210000
+SUMMARY:GO4DANCE 5de jaar Latin/Ballroom – les 4
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-ml@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270215T184500
+DTEND;TZID=Europe/Brussels:20270215T200000
+SUMMARY:GO4DANCE Lijndans – les 5
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-m1@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270215T200000
+DTEND;TZID=Europe/Brussels:20270215T211500
+SUMMARY:GO4DANCE 1ste jaar Latin/Ballroom – les 5
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-vl@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270219T191500
+DTEND;TZID=Europe/Brussels:20270219T203000
+SUMMARY:GO4DANCE Latino-mix gevorderden
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-da@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270219T204500
+DTEND;TZID=Europe/Brussels:20270220T000000
+SUMMARY:GO4DANCE Geleide dansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-z3@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270221T183000
+DTEND;TZID=Europe/Brussels:20270221T194500
+SUMMARY:GO4DANCE 3de jaar Latin/Ballroom – les 5
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-z5@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270221T194500
+DTEND;TZID=Europe/Brussels:20270221T210000
+SUMMARY:GO4DANCE 5de jaar Latin/Ballroom – les 5
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-ml@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270222T184500
+DTEND;TZID=Europe/Brussels:20270222T200000
+SUMMARY:GO4DANCE Lijndans – les 6
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-m1@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270222T200000
+DTEND;TZID=Europe/Brussels:20270222T211500
+SUMMARY:GO4DANCE 1ste jaar Latin/Ballroom – les 6
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-z3@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270228T183000
+DTEND;TZID=Europe/Brussels:20270228T194500
+SUMMARY:GO4DANCE 3de jaar Latin/Ballroom – les 6
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-z5@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270228T194500
+DTEND;TZID=Europe/Brussels:20270228T210000
+SUMMARY:GO4DANCE 5de jaar Latin/Ballroom – les 6
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-ml@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270301T184500
+DTEND;TZID=Europe/Brussels:20270301T200000
+SUMMARY:GO4DANCE Lijndans – les 7
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-m1@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270301T200000
+DTEND;TZID=Europe/Brussels:20270301T211500
+SUMMARY:GO4DANCE 1ste jaar Latin/Ballroom – les 7
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-vl@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270305T191500
+DTEND;TZID=Europe/Brussels:20270305T203000
+SUMMARY:GO4DANCE Latino-mix gevorderden
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-da@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270305T204500
+DTEND;TZID=Europe/Brussels:20270306T000000
+SUMMARY:GO4DANCE Geleide dansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-z3@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270307T183000
+DTEND;TZID=Europe/Brussels:20270307T194500
+SUMMARY:GO4DANCE 3de jaar Latin/Ballroom – les 7
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-z5@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270307T194500
+DTEND;TZID=Europe/Brussels:20270307T210000
+SUMMARY:GO4DANCE 5de jaar Latin/Ballroom – les 7
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-ml@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270308T184500
+DTEND;TZID=Europe/Brussels:20270308T200000
+SUMMARY:GO4DANCE Lijndans – les 8
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-m1@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270308T200000
+DTEND;TZID=Europe/Brussels:20270308T211500
+SUMMARY:GO4DANCE 1ste jaar Latin/Ballroom – les 8
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-14-z3@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270314T183000
+DTEND;TZID=Europe/Brussels:20270314T194500
+SUMMARY:GO4DANCE 3de jaar Latin/Ballroom – les 8
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-14-z5@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270314T194500
+DTEND;TZID=Europe/Brussels:20270314T210000
+SUMMARY:GO4DANCE 5de jaar Latin/Ballroom – les 8
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-15-ml@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270315T184500
+DTEND;TZID=Europe/Brussels:20270315T200000
+SUMMARY:GO4DANCE Lijndans – les 9
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-15-m1@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270315T200000
+DTEND;TZID=Europe/Brussels:20270315T211500
+SUMMARY:GO4DANCE 1ste jaar Latin/Ballroom – les 9
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-vl@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270326T191500
+DTEND;TZID=Europe/Brussels:20270326T203000
+SUMMARY:GO4DANCE Latino-mix gevorderden
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-da@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270326T204500
+DTEND;TZID=Europe/Brussels:20270327T000000
+SUMMARY:GO4DANCE Geleide dansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-11-z3@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270411T183000
+DTEND;TZID=Europe/Brussels:20270411T194500
+SUMMARY:GO4DANCE 3de jaar Latin/Ballroom – les 9
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-11-z5@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270411T194500
+DTEND;TZID=Europe/Brussels:20270411T210000
+SUMMARY:GO4DANCE 5de jaar Latin/Ballroom – les 9
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-12-ml@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270412T184500
+DTEND;TZID=Europe/Brussels:20270412T200000
+SUMMARY:GO4DANCE Lijndans – les 10
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-12-m1@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270412T200000
+DTEND;TZID=Europe/Brussels:20270412T211500
+SUMMARY:GO4DANCE 1ste jaar Latin/Ballroom – les 10
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-16-vl@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270416T191500
+DTEND;TZID=Europe/Brussels:20270416T203000
+SUMMARY:GO4DANCE Latino-mix gevorderden
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-16-da@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270416T204500
+DTEND;TZID=Europe/Brussels:20270417T000000
+SUMMARY:GO4DANCE Geleide dansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-23-vl@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270423T191500
+DTEND;TZID=Europe/Brussels:20270423T203000
+SUMMARY:GO4DANCE Latino-mix gevorderden
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-23-da@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270423T204500
+DTEND;TZID=Europe/Brussels:20270424T000000
+SUMMARY:GO4DANCE Geleide dansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-25-z3@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270425T183000
+DTEND;TZID=Europe/Brussels:20270425T194500
+SUMMARY:GO4DANCE 3de jaar Latin/Ballroom – les 10
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-25-z5@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;TZID=Europe/Brussels:20270425T194500
+DTEND;TZID=Europe/Brussels:20270425T210000
+SUMMARY:GO4DANCE 5de jaar Latin/Ballroom – les 10
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Actuele kalender: https://claude.ai/artifact/XRBqWM4YAUP3wRCTRv
+ TqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-15-di@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+TRANSP:TRANSPARENT
+SUMMARY:GO4DANCE Diner-dansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
+ qWM4YAUP3wRCTRvTqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-28-zd@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+TRANSP:TRANSPARENT
+SUMMARY:GO4DANCE Geleide zomerdansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
+ qWM4YAUP3wRCTRvTqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-11-zd@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+TRANSP:TRANSPARENT
+SUMMARY:GO4DANCE Geleide zomerdansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
+ qWM4YAUP3wRCTRvTqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-16-zd@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+TRANSP:TRANSPARENT
+SUMMARY:GO4DANCE Geleide zomerdansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
+ qWM4YAUP3wRCTRvTqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-30-zd@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+TRANSP:TRANSPARENT
+SUMMARY:GO4DANCE Geleide zomerdansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
+ qWM4YAUP3wRCTRvTqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-20-zd@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+TRANSP:TRANSPARENT
+SUMMARY:GO4DANCE Geleide zomerdansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
+ qWM4YAUP3wRCTRvTqBE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-10-zd@go4dance-kalender
+DTSTAMP:20261221T142002Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+TRANSP:TRANSPARENT
+SUMMARY:GO4DANCE Geleide zomerdansavond
+LOCATION:Zaal Plazarama\, Overwinningsstraat 133\, 2830 Willebroek
+DESCRIPTION:Uur volgt nog. Actuele kalender: https://claude.ai/artifact/XRB
+ qWM4YAUP3wRCTRvTqBE
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

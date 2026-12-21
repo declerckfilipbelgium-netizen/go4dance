@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GO4DANCE lessenkalender</title>
+<meta name="claude:search" content="Lessenkalender van een dansschool: een maandkalender met de komende lessen per groep (Latin/Ballroom per jaar, lijndans, latino-mix) en de geleide dansavonden. Bezoekers filteren op hun eigen groep, zien de eerstvolgende les en welke lessen afgelast of verplaatst zijn, en zetten hun lessenreeks in hun eigen agenda via een .ics-link. Lijkt op een lesrooster of clubagenda, in een rode kop met gekleurde labels per groep.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#14090c);--ink:light-dark(#1a1114,#f6eef0);--mute:light-dark(#6b5a60,#b9a7ad);
+--band:#8f1028;--bandInk:#fff;--line:light-dark(#eadfe2,#3a2329);--cell:light-dark(#fbf7f8,#1e1014);
+--acc:light-dark(#1f5fff,#7ea2ff);
+--z3:light-dark(#c2255c,#f06595);--z5:light-dark(#7b2cbf,#c084fc);--ml:light-dark(#d9480f,#ff922b);
+--m1:light-dark(#1c64c4,#74c0fc);--vl:light-dark(#0b8a67,#38d9a9);--da:light-dark(#3d3a3b,#d0c9cb);--fe:light-dark(#b07800,#ffd43b);--di:light-dark(#b07800,#ffd43b);--zd:light-dark(#0b7285,#66d9e8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,56px);font-weight:800}
+h2{font-size:clamp(30px,4vw,42px);font-weight:800}
+h3{font-size:24px;font-weight:700}
+header{background:var(--band);color:var(--bandInk)}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 40px;align-items:end}
+header p{margin:8px 0 0;opacity:.9}
+#next{background:#fff;color:#1a1114;border-radius:14px;padding:18px 20px}
+#next small{display:block;color:#8f1028;font-weight:700}
+#next b{display:block;font-family:"Big Shoulders Display",Impact,sans-serif;font-size:30px;line-height:1.05;margin:4px 0}
+#next .r{display:flex;gap:8px;align-items:center;margin-top:6px}
+@media(max-width:760px){header .wrap{grid-template-columns:minmax(0,1fr)}}
+#news{background:light-dark(#fff4d6,#3a2a05);color:var(--ink)}
+#news .band{padding-block:14px}
+#news ul{margin:0;padding-left:20px}
+nav#f{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+nav#f button{font:600 15px Figtree,sans-serif;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:8px}
+nav#f button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;background:var(--c)}
+.mh{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.mh button{font:700 22px Figtree,sans-serif;width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.mh button:disabled{opacity:.3;cursor:default}
+#grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+#grid .wd{font-weight:700;color:var(--mute);font-size:14px;padding:4px 6px}
+#grid .d{background:var(--cell);border-radius:8px;min-height:104px;padding:6px;display:flex;flex-direction:column;gap:4px}
+#grid .d.o{background:transparent}
+#grid .d.t{outline:2px solid var(--acc)}
+#grid .n{font-size:14px;font-weight:700;color:var(--mute)}
+.ev{border-left:4px solid var(--c);background:color-mix(in srgb,var(--c) 14%,transparent);border-radius:4px;padding:2px 6px;font-size:13px;line-height:1.3}
+.ev b{display:block}
+.ev.x{text-decoration:line-through;opacity:.6}
+.ev.m{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--c) 18%,transparent) 0 6px,transparent 6px 12px)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:0 6px;border-radius:4px;background:var(--ink);color:var(--bg);text-decoration:none}
+.tag.x{background:#c92a2a;color:#fff}.tag.m{background:#e67700;color:#fff}.tag.p{background:var(--acc);color:#fff}
+#agenda{display:none;list-style:none;margin:0;padding:0}
+#agenda li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+#agenda .dd{font-weight:700;line-height:1.2}
+#agenda .dd span{display:block;font-family:"Big Shoulders Display",Impact,sans-serif;font-size:30px}
+#agenda .evs{display:grid;gap:6px}
+#agenda .ev{font-size:15px;padding:6px 10px}
+@media(max-width:700px){#grid{display:none}#agenda{display:block}}
+.empty{color:var(--mute);padding:12px 0}
+#groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:20px}
+.g{border-top:6px solid var(--c);background:var(--cell);border-radius:10px;padding:16px}
+.g p{margin:2px 0 10px;color:var(--mute)}
+.g ol{list-style:none;margin:0;padding:0}
+.g li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-top:1px solid var(--line);font-size:15px}
+.g li.past{color:var(--mute)}
+.g li.x span:last-child{text-decoration:line-through}
+.alt{background:var(--cell)}
+#agenda-sec .lead{max-width:70ch}
+#ics{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin:20px 0}
+.ic{border-left:6px solid var(--c);background:var(--cell);border-radius:10px;padding:14px 16px;display:grid;gap:10px}
+.ic h3{font-size:22px}
+.ic .b{display:flex;flex-wrap:wrap;gap:8px}
+.ic a,.ic button{font:600 15px Figtree,sans-serif;min-height:44px;padding:10px 14px;border-radius:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+.ic a.pri{background:var(--band);border-color:var(--band);color:#fff}
+.ic code{font-size:13px;color:var(--mute)}
+details{margin-top:8px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+footer{background:var(--band);color:var(--bandInk)}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+footer p{margin:0}
+footer a{color:#fff}
+@media(prefers-reduced-motion:no-preference){nav#f button{transition:background .15s}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div>
+   <h1>GO4DANCE lessenkalender</h1>
+   <p>Komende lessen en dansavonden tot september 2027 · Zaal Plazarama, Willebroek</p>
+  </div>
+  <div id="next" aria-live="polite"></div>
+ </div>
+</header>
+
+<section id="news" hidden><div class="band"><div class="wrap"><strong>Wijzigingen</strong><ul id="newsList"></ul></div></div></section>
+
+<main class="band">
+ <div class="wrap">
+  <nav id="f" aria-label="Toon groep"></nav>
+  <div class="mh">
+   <button id="prev" aria-label="Vorige maand">‹</button>
+   <h2 id="mt"></h2>
+   <button id="nextM" aria-label="Volgende maand">›</button>
+  </div>
+  <div id="grid"></div>
+  <ul id="agenda"></ul>
+ </div>
+</main>
+
+<section class="band alt">
+ <div class="wrap">
+  <h2>Komende lessen per groep</h2>
+  <div id="groups"></div>
+ </div>
+</section>
+
+<section class="band" id="agenda-sec">
+ <div class="wrap">
+  <h2>In je eigen agenda</h2>
+  <p class="lead">Zet je lessenreeks in de agenda van je gsm of computer. Feestavond en diner-dansavond zitten in elke reeks. Je agenda krijgt de data zoals ze nu zijn: een les die later afgelast of verplaatst wordt, zie je altijd hier op deze pagina.</p>
+  <div id="ics"></div>
+  <details><summary>Werkt de knop niet? Zo voeg je de link zelf toe</summary><p><strong>iPhone:</strong> kopieer de link en open Instellingen › Agenda › Accounts › Voeg account toe › Andere › Voeg agenda-abonnement toe. Plak de link.</p><p><strong>Google Agenda (ook Android):</strong> kopieer de link en open Google Agenda op een computer. Klik naast <em>Andere agenda's</em> op <strong>+</strong>, kies <strong>Via URL</strong> en plak de link. Daarna verschijnt hij ook op je gsm.</p><p><strong>Outlook:</strong> Agenda toevoegen › Abonneren via internet, en plak de link.</p></details>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p><strong>Dansschool GO4DANCE</strong><br>Zaal Plazarama, Overwinningsstraat 133, 2830 Willebroek</p>
+  <p>Info: 0496/20 58 10<br>go4dance@hotmail.com</p>
+  <p><a href="https://www.inforegio.be/dansschool-go4dance-willebroek">inforegio.be/dansschool-go4dance-willebroek</a></p>
+ </div>
+</footer>
+
+<script type="application/json" id="data">
+{
+ "uitleg": "Enige bron voor de pagina en de .ics-bestanden. lessen: [datum, groep, lesnummer?, {van, tot}?]. wijzigingen: {d, g, st: afgelast|verplaatst, naar?, van?, note?}. van/tot = uren voor de agenda; z5 en m1 eindigen zonder opgegeven einduur na 1u15.",
+ "groepen": {
+ "z3":{"n": "3de jaar Latin/Ballroom", "s": "3de jaar", "dag": "Zondag", "van": "18:30", "tot": "19:45"},
+ "z5":{"n": "5de jaar Latin/Ballroom", "s": "5de jaar", "dag": "Zondag", "van": "19:45", "tot": "21:00"},
+ "ml":{"n": "Lijndans", "s": "Lijndans", "dag": "Maandag", "van": "18:45", "tot": "20:00"},
+ "m1":{"n": "1ste jaar Latin/Ballroom", "s": "1ste jaar", "dag": "Maandag", "van": "20:00", "tot": "21:15", "x": "inloopcursus"},
+ "vl":{"n": "Latino-mix gevorderden", "s": "Latino-mix", "dag": "Vrijdag", "van": "19:15", "tot": "20:30", "toonTot": true},
+ "da":{"n": "Geleide dansavond", "s": "Dansavond", "dag": "Vrijdag", "van": "20:45", "tot": "24:00", "toonTot": true},
+ "zd":{"n": "Geleide zomerdansavond", "s": "Zomerdansavond", "dag": "Vrijdag"},
+ "fe":{"n": "Feestavond", "s": "Feestavond", "dag": "Zaterdag", "iedereen": true},
+ "di":{"n": "Diner-dansavond", "s": "Diner-dansavond", "dag": "Zaterdag", "iedereen": true}
+ },
+ "lessen": [
+  ["2026-12-21", "ml", 10],
+  ["2026-12-21", "m1", 10],
+  ["2027-01-09", "fe"],
+  ["2027-01-11", "ml", 1],
+  ["2027-01-11", "m1", 1],
+  ["2027-01-15", "vl"],
+  ["2027-01-15", "da", {"van": "21:00"}],
+  ["2027-01-17", "z3", 1],
+  ["2027-01-17", "z5", 1],
+  ["2027-01-18", "ml", 2],
+  ["2027-01-18", "m1", 2],
+  ["2027-01-24", "z3", 2],
+  ["2027-01-24", "z5", 2],
+  ["2027-01-25", "ml", 3],
+  ["2027-01-25", "m1", 3],
+  ["2027-01-29", "vl"],
+  ["2027-01-29", "da"],
+  ["2027-01-31", "z3", 3],
+  ["2027-01-31", "z5", 3],
+  ["2027-02-01", "ml", 4],
+  ["2027-02-01", "m1", 4],
+  ["2027-02-07", "z3", 4],
+  ["2027-02-07", "z5", 4],
+  ["2027-02-15", "ml", 5],
+  ["2027-02-15", "m1", 5],
+  ["2027-02-19", "vl"],
+  ["2027-02-19", "da"],
+  ["2027-02-21", "z3", 5],
+  ["2027-02-21", "z5", 5],
+  ["2027-02-22", "ml", 6],
+  ["2027-02-22", "m1", 6],
+  ["2027-02-28", "z3", 6],
+  ["2027-02-28", "z5", 6],
+  ["2027-03-01", "ml", 7],
+  ["2027-03-01", "m1", 7],
+  ["2027-03-05", "vl"],
+  ["2027-03-05", "da"],
+  ["2027-03-07", "z3", 7],
+  ["2027-03-07", "z5", 7],
+  ["2027-03-08", "ml", 8],
+  ["2027-03-08", "m1", 8],
+  ["2027-03-14", "z3", 8],
+  ["2027-03-14", "z5", 8],
+  ["2027-03-15", "ml", 9],
+  ["2027-03-15", "m1", 9],
+  ["2027-03-26", "vl"],
+  ["2027-03-26", "da"],
+  ["2027-04-11", "z3", 9],
+  ["2027-04-11", "z5", 9],
+  ["2027-04-12", "ml", 10],
+  ["2027-04-12", "m1", 10],
+  ["2027-04-16", "vl"],
+  ["2027-04-16", "da"],
+  ["2027-04-23", "vl"],
+  ["2027-04-23", "da"],
+  ["2027-04-25", "z3", 10],
+  ["2027-04-25", "z5", 10],
+  ["2027-05-15", "di"],
+  ["2027-05-28", "zd"],
+  ["2027-06-11", "zd"],
+  ["2027-07-16", "zd"],
+  ["2027-07-30", "zd"],
+  ["2027-08-20", "zd"],
+  ["2027-09-10", "zd"]
+ ],
+ "wijzigingen": []
+}
+</script>
+<script>
+{
+const now=new Date(),T=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+const DATA=JSON.parse(document.getElementById('data').textContent);
+const G=DATA.groepen,W=DATA.wijzigingen;
+const hm=t=>t?t.replace(':','.'):'';
+Object.values(G).forEach(g=>{g.t=g.van?(g.toonTot?`${hm(g.van)} – ${hm(g.tot)}`:hm(g.van)):''});
+const E=DATA.lessen.map(([d,g,les,o])=>{if(les&&typeof les=='object'){o=les;les=0}const e={d,g};if(les)e.les=les;if(o&&o.van)e.t=G[g].toonTot?`${hm(o.van)} – ${hm(o.tot||G[g].tot)}`:hm(o.van);return e});
+
+/* ===== verwerken ===== */
+W.forEach(w=>{
+ const e=E.find(e=>e.d==w.d&&e.g==w.g); if(!e) return;
+ if(w.st=='afgelast'){e.x=1;e.note=w.note}
+ if(w.st=='verplaatst'){e.x=1;e.moved=w.naar;e.note=w.note;
+  E.push({...e,x:0,moved:0,d:w.naar,t:w.van?hm(w.van):e.t,from:w.d,note:w.note})}
+});
+E.splice(0,E.length,...E.filter(e=>e.d>=T));
+E.sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:Object.keys(G).indexOf(a.g)-Object.keys(G).indexOf(b.g));
+
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const DN=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
+const MN=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
+const fd=(s,y)=>{const d=pd(s);return `${DN[d.getDay()]} ${d.getDate()} ${MN[d.getMonth()]}${y?' '+d.getFullYear():''}`};
+const sd=s=>{const d=pd(s);return `${DN[d.getDay()].slice(0,2)} ${d.getDate()} ${MN[d.getMonth()].slice(0,3)}`};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lesTxt=e=>e.eerste?'eerste les 2027':e.les?`les ${e.les}`:'';
+const tijd=e=>e.t||G[e.g].t;
+
+let sel='alle';try{sel=localStorage.getItem('g4d-groep')||'alle'}catch(_){}
+if(sel!='alle'&&!G[sel])sel='alle';
+const SP=['fe','di'];
+const vis=e=>sel=='alle'||e.g==sel||(sel=='vl'&&e.g=='da')||(sel=='da'&&e.g=='zd')||SP.includes(e.g);
+
+/* filter */
+const fb=[['alle','Alle groepen'],...Object.keys(G).filter(k=>!SP.includes(k)).map(k=>[k,`${G[k].dag.slice(0,2)} · ${G[k].s}`])];
+const nav=document.getElementById('f');
+function drawNav(){nav.innerHTML=fb.map(([k,l])=>`<button data-g="${k}" aria-pressed="${sel==k}">${k!='alle'?`<span class="dot" style="--c:var(--${k})"></span>`:''}${esc(l)}</button>`).join('')}
+nav.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;sel=b.dataset.g;try{localStorage.setItem('g4d-groep',sel)}catch(_){}drawAll()});
+
+/* volgende */
+function drawNext(){
+ const up=E.filter(e=>e.d>=T&&!e.x&&vis(e));
+ const el=document.getElementById('next');
+ if(!up.length){el.innerHTML='<small>Volgende</small><b>Nog geen nieuwe data</b>De volgende lessenreeks verschijnt hier zodra ze bekend is.';return}
+ const d=up[0].d,same=up.filter(e=>e.d==d);
+ el.innerHTML=`<small>${d==T?'Vandaag':'Eerstvolgende'}</small><b>${esc(fd(d,1))}</b>`+same.map(e=>`<div class="r"><span class="dot" style="--c:var(--${e.g})"></span><span><strong>${esc(G[e.g].n)}</strong>${tijd(e)?' · '+esc(tijd(e)):''}${e.p?' <span class="tag p">gratis proefles</span>':''}${e.from?' <span class="tag m">verplaatst</span>':''}</span></div>`).join('');
+}
+
+/* wijzigingen */
+function drawNews(){
+ const ws=W.filter(w=>w.d>=T||(w.naar&&w.naar>=T));
+ document.getElementById('news').hidden=!ws.length;
+ document.getElementById('newsList').innerHTML=ws.map(w=>`<li><strong>${esc(G[w.g]?.n)}</strong> van ${esc(fd(w.d))}: ${w.st=='verplaatst'?`verplaatst naar ${esc(fd(w.naar))}${w.van?' om '+esc(hm(w.van)):''}`:'afgelast'}${w.note?' – '+esc(w.note):''}</li>`).join('');
+}
+
+/* maand */
+const months=[...new Set(E.map(e=>e.d.slice(0,7)))].sort();
+let mi=months.indexOf(T.slice(0,7));
+if(mi<0)mi=T<months[0]?0:months.length-1;
+function evHtml(e){
+ const c=e.x?(e.moved?'m x':'x'):'';
+ const st=e.x?(e.moved?` <span class="tag m">→ ${esc(sd(e.moved))}</span>`:' <span class="tag x">afgelast</span>'):e.from?' <span class="tag m">verplaatst</span>':e.p?' <span class="tag p">proefles</span>':'';
+ return `<div class="ev ${c}" style="--c:var(--${e.g})"><b>${esc(G[e.g].s)}</b>${esc(tijd(e))}${lesTxt(e)?' · '+lesTxt(e):''}${st}</div>`;
+}
+function drawMonth(){
+ const ym=months[mi],[y,m]=ym.split('-').map(Number);
+ document.getElementById('mt').textContent=`${MN[m-1]} ${y}`;
+ document.getElementById('prev').disabled=mi==0;
+ document.getElementById('nextM').disabled=mi==months.length-1;
+ const ev=E.filter(e=>e.d.startsWith(ym)&&vis(e));
+ const first=new Date(y,m-1,1),off=(first.getDay()+6)%7,days=new Date(y,m,0).getDate();
+ let h=['ma','di','wo','do','vr','za','zo'].map(d=>`<div class="wd">${d}</div>`).join('');
+ for(let i=0;i<off;i++)h+='<div class="d o"></div>';
+ for(let d=1;d<=days;d++){
+  const ds=`${ym}-${String(d).padStart(2,'0')}`;
+  h+=`<div class="d${ds==T?' t':''}"><span class="n">${d}</span>${ev.filter(e=>e.d==ds).map(evHtml).join('')}</div>`;
+ }
+ document.getElementById('grid').innerHTML=h;
+ const byDay=[...new Set(ev.map(e=>e.d))];
+ document.getElementById('agenda').innerHTML=byDay.length?byDay.map(ds=>{const d=pd(ds);return `<li><div class="dd">${DN[d.getDay()].slice(0,2)}<span>${d.getDate()}</span></div><div class="evs">${ev.filter(e=>e.d==ds).map(evHtml).join('')}</div></li>`}).join(''):'<li class="empty">Geen lessen deze maand.</li>';
+}
+document.getElementById('prev').addEventListener('click',()=>{if(mi>0){mi--;drawMonth()}});
+document.getElementById('nextM').addEventListener('click',()=>{if(mi<months.length-1){mi++;drawMonth()}});
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key=='ArrowLeft'&&mi>0){mi--;drawMonth()}if(e.key=='ArrowRight'&&mi<months.length-1){mi++;drawMonth()}});
+
+/* per groep */
+function drawGroups(){
+ document.getElementById('groups').innerHTML=Object.keys(G).filter(k=>!SP.includes(k)&&(sel=='alle'||k==sel||(sel=='vl'&&k=='da')||(sel=='da'&&k=='zd'))).map(k=>{
+  const g=G[k],rows=E.filter(e=>e.g==k);
+  return `<div class="g" style="--c:var(--${k})"><h3>${esc(g.n)}</h3><p>${esc(g.dag)} · ${esc(g.t)}${g.x?' · '+esc(g.x):''}</p><ol>${rows.map(e=>`<li class="${e.d<T?'past':''} ${e.x?'x':''}"><span>${esc(lesTxt(e)||'')}${e.x?(e.moved?' <span class="tag m">verplaatst</span>':' <span class="tag x">afgelast</span>'):''}</span><span>${esc(sd(e.d))} ${e.d.slice(0,4)}</span></li>`).join('')}</ol></div>`;
+ }).join('');
+}
+
+/* agenda-bestanden */
+function drawIcs(){
+ const keys=Object.keys(G).filter(k=>!SP.includes(k)&&(sel=='alle'||k==sel||(sel=='vl'&&k=='da')||(sel=='da'&&k=='zd')));
+ if(sel=='alle')keys.push('alles');
+ document.getElementById('ics').innerHTML=keys.map(k=>{
+  let u=`ics/${k}.ics`;try{const x=new URL(u,document.baseURI);if(/^https?:$/.test(x.protocol))u=x.href}catch(_){}
+  const w=/^https:/.test(u)?u.replace(/^https:/,'webcal:'):u;
+  const n=k=='alles'?'Alle lessen en avonden':`${G[k].dag} · ${G[k].n}`;
+  return `<div class="ic" style="--c:var(--${k=='alles'?'ink':k})"><h3>${esc(n)}</h3><div class="b"><a class="pri" href="${esc(w)}" target="_blank" rel="noopener">Toevoegen aan agenda</a><button data-u="${esc(u)}">Kopieer link</button></div><code>${esc(u)}</code></div>`;
+ }).join('');
+}
+document.getElementById('ics').addEventListener('click',async ev=>{const b=ev.target.closest('button[data-u]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.u);b.textContent='Gekopieerd'}catch(_){b.textContent='Kopieer de link hieronder'}setTimeout(()=>b.textContent='Kopieer link',2500)});
+
+function drawAll(){drawNav();drawNext();drawNews();drawMonth();drawGroups();drawIcs()}
+drawAll();
+
+addEventListener('claude:export',e=>e.detail.setRows('#groups',E.map(x=>({Datum:fd(x.d,1),Groep:G[x.g].n,Uur:tijd(x),Les:lesTxt(x),Status:x.x?(x.moved?'verplaatst naar '+fd(x.moved,1):'afgelast'):x.from?'verplaatst':''}))));
+}
+</script>
+</body>
+</html>
