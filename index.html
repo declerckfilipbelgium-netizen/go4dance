@@ -81,6 +81,8 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .ic a.pri{background:var(--band);border-color:var(--band);color:#fff}
 .ic code{font-size:13px;color:var(--mute)}
 details{margin-top:8px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+#mirror{background:#ffd43b;color:#1a1114;padding:10px max(5vw,16px);font-weight:600}
+#mirror a{color:#1a1114}
 footer{background:var(--band);color:var(--bandInk)}
 footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 footer p{margin:0}
@@ -89,6 +91,7 @@ footer a{color:#fff}
 </style>
 </head>
 <body>
+<div id="mirror" hidden><div class="wrap">Dit is een kopie die één keer per dag wordt bijgewerkt. <a href="https://declerckfilipbelgium-netizen.github.io/go4dance/" target="_blank" rel="noopener">Altijd de nieuwste kalender ↗</a></div></div>
 <header class="band">
  <div class="wrap">
   <div>
@@ -327,6 +330,7 @@ function drawIcs(){
 }
 document.getElementById('ics').addEventListener('click',async ev=>{const b=ev.target.closest('button[data-u]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.u);b.textContent='Gekopieerd'}catch(_){b.textContent='Kopieer de link hieronder'}setTimeout(()=>b.textContent='Kopieer link',2500)});
 
+try{if(!/github\.io$/.test(location.hostname))document.getElementById('mirror').hidden=false}catch(_){}
 function drawAll(){drawNav();drawNext();drawNews();drawMonth();drawGroups();drawIcs()}
 drawAll();
 
